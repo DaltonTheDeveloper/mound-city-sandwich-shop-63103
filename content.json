@@ -1,0 +1,19 @@
+{
+  "name": "Mound City Sandwich Shop",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Mound City Sandwich Shop. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+13146523354",
+  "address": "2906 Market Street, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#8120e1",
+    "accent": "#b1b6f1"
+  },
+  "recommended_domain": "moundcitysandwichshop.us",
+  "template": "bold"
+}
